@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Evaluator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+    <div class="header">
+        <h1>🎓 Arellano University Grading System</h1>
+        <p>Student Grade Evaluator</p>
+    </div>
+
+    <label>Student Name</label>
+    <input type="text" id="studentName" placeholder="Enter student name">
+
+    <label>Grade 1</label>
+    <input type="number" id="grade1" placeholder="0 - 100">
+
+    <label>Grade 2</label>
+    <input type="number" id="grade2" placeholder="0 - 100">
+
+    <label>Grade 3</label>
+    <input type="number" id="grade3" placeholder="0 - 100">
+
+    <button onclick="evaluateGrade()">Compute Average</button>
+
+    <div class="result">
+        <p id="output">Result will appear here.</p>
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
